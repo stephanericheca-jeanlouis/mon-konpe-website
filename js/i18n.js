@@ -69,7 +69,7 @@ var DICT = {
       { t: 'Konpè toujou anonse sa l fè', d: 'Yon moun ki pa wè pa ka verifye ekran an. Se poutèt sa Konpè di tout bagay a vwa wo anvan li fè l.' }
     ],
     instTitle: 'Telechaje ak enstale', instIntro: 'Mon Konpè disponib sèlman pou Android, kòm yon fichye APK. Li poko sou Play Store.',
-    apk: 'Telechaje APK a', mVer: 'Vèsyon', mPlat: 'Platfòm', mSize: 'Gwosè', proto: '0.1 (prototip)',
+    apk: 'Telechaje MonKonpe', mVer: 'Vèsyon', mPlat: 'Platfòm', mSize: 'Gwosè', proto: '0.1 (prototip)',
     instSteps: 'Enstalasyon ak konfigirasyon (yon sèl fwa, pa yon moun ki konn li epi ki wè)',
     install: ['Telechaje fichye APK a sou telefòn Android ou.', 'Louvri l. Si telefòn lan mande, otorize enstalasyon aplikasyon ki pa sòti nan Play Store.', 'Peze "Enstale".', 'Louvri Mon Konpè epi bay pèmisyon yo.', 'Anrejistre de vwa: vwa pa ou a ak vwa mèt telefòn lan.'],
     warnLead: 'Atansyon.', warn: 'Telechaje APK a sèlman sou paj sa a oswa sou depo GitHub ofisyèl la. Yon fichye ki sòti yon lòt kote ka danjere.',
